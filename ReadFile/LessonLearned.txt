@@ -1,0 +1,6 @@
+What I learned today is that Flush() use to save the file instantly to the system. 
+
+StreamWriter can accept two different argument which is the String filename 
+or the name of the FileStream instance. 
+
+WriteLine() it writes characters line by line
