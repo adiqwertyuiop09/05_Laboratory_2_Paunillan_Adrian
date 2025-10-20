@@ -13,13 +13,14 @@ namespace ReadFile
 {
     public partial class FrmOpenTextFile : Form
     {
+        FrmStudentRecord studRecord;
         public FrmOpenTextFile()
         {
             InitializeComponent();
             btnOpen.BackColor = ColorTranslator.FromHtml("#F08080");
             button1.BackColor = ColorTranslator.FromHtml("#F08080");
         }
-        FrmStudentRecord stdrecord = new FrmStudentRecord();
+        
         public void DisplayToList(String path)
         {
             openFileDialog1.InitialDirectory = @"C:\";
@@ -40,7 +41,8 @@ namespace ReadFile
         }
         private void button1_Click(object sender, EventArgs e)
         {
-            stdrecord.Show();
+            studRecord = new FrmStudentRecord();
+            studRecord.Show();
             this.Hide();
         }
 

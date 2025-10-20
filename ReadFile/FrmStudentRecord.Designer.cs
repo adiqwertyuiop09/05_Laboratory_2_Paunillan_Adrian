@@ -28,88 +28,100 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lvlv = new System.Windows.Forms.ListView();
+            this.listViewRecord = new System.Windows.Forms.ListView();
             this.btnRegister = new System.Windows.Forms.Button();
             this.btnFind = new System.Windows.Forms.Button();
             this.btnUpload = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             this.SuspendLayout();
             // 
-            // lvlv
+            // listViewRecord
             // 
-            this.lvlv.HideSelection = false;
-            this.lvlv.Location = new System.Drawing.Point(37, 82);
-            this.lvlv.Name = "lvlv";
-            this.lvlv.Size = new System.Drawing.Size(579, 233);
-            this.lvlv.TabIndex = 0;
-            this.lvlv.UseCompatibleStateImageBehavior = false;
+            this.listViewRecord.HideSelection = false;
+            this.listViewRecord.Location = new System.Drawing.Point(49, 101);
+            this.listViewRecord.Margin = new System.Windows.Forms.Padding(4);
+            this.listViewRecord.Name = "listViewRecord";
+            this.listViewRecord.Size = new System.Drawing.Size(771, 286);
+            this.listViewRecord.TabIndex = 0;
+            this.listViewRecord.UseCompatibleStateImageBehavior = false;
             // 
             // btnRegister
             // 
             this.btnRegister.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRegister.Location = new System.Drawing.Point(655, 82);
+            this.btnRegister.Location = new System.Drawing.Point(873, 101);
+            this.btnRegister.Margin = new System.Windows.Forms.Padding(4);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(121, 56);
+            this.btnRegister.Size = new System.Drawing.Size(161, 69);
             this.btnRegister.TabIndex = 1;
             this.btnRegister.Text = "Register";
             this.btnRegister.UseVisualStyleBackColor = true;
-          
+            this.btnRegister.Click += new System.EventHandler(this.btnRegister_Click);
             // 
             // btnFind
             // 
             this.btnFind.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnFind.Location = new System.Drawing.Point(655, 164);
+            this.btnFind.Location = new System.Drawing.Point(873, 202);
+            this.btnFind.Margin = new System.Windows.Forms.Padding(4);
             this.btnFind.Name = "btnFind";
-            this.btnFind.Size = new System.Drawing.Size(121, 56);
+            this.btnFind.Size = new System.Drawing.Size(161, 69);
             this.btnFind.TabIndex = 2;
             this.btnFind.Text = "Find";
             this.btnFind.UseVisualStyleBackColor = true;
-           
+            this.btnFind.Click += new System.EventHandler(this.btnFind_Click);
             // 
             // btnUpload
             // 
             this.btnUpload.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUpload.Location = new System.Drawing.Point(655, 259);
+            this.btnUpload.Location = new System.Drawing.Point(873, 319);
+            this.btnUpload.Margin = new System.Windows.Forms.Padding(4);
             this.btnUpload.Name = "btnUpload";
-            this.btnUpload.Size = new System.Drawing.Size(121, 56);
+            this.btnUpload.Size = new System.Drawing.Size(161, 69);
             this.btnUpload.TabIndex = 3;
             this.btnUpload.Text = "Upload";
             this.btnUpload.UseVisualStyleBackColor = true;
-         
+            this.btnUpload.Click += new System.EventHandler(this.btnUpload_Click);
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(34, 31);
+            this.label1.Location = new System.Drawing.Point(45, 38);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(137, 25);
+            this.label1.Size = new System.Drawing.Size(171, 31);
             this.label1.TabIndex = 4;
             this.label1.Text = "ViewRecord";
             // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
             // FrmStudentRecord
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1067, 554);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnUpload);
             this.Controls.Add(this.btnFind);
             this.Controls.Add(this.btnRegister);
-            this.Controls.Add(this.lvlv);
+            this.Controls.Add(this.listViewRecord);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FrmStudentRecord";
             this.Text = "FrmStudentRecord";
-    
+            this.Load += new System.EventHandler(this.FrmStudentRecord_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
         }
 
         #endregion
-        private System.Windows.Forms.ListView lvlv;
+        private System.Windows.Forms.ListView listViewRecord;
         private System.Windows.Forms.Button btnRegister;
         private System.Windows.Forms.Button btnFind;
         private System.Windows.Forms.Button btnUpload;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }

@@ -69,6 +69,12 @@
     <EmbeddedResource Include="FrmOpenTextFile.resx">
       <DependentUpon>FrmOpenTextFile.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmRegistration.resx">
+      <DependentUpon>FrmRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmStudentRecord.resx">
+      <DependentUpon>FrmStudentRecord.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
